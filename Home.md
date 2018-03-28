@@ -1,4 +1,4 @@
-Welcome to the Infrastructure-Monitoring-and-Inventory wiki!
+Welcome to the Infrastructure Monitoring and Inventory wiki!
 
-Infrastructure Monitoring and Inventory wiki is a system developed by the Interactive Modules for Innovation team.
+__Infrastructure Monitoring and Inventory__ is a system developed by the __Interactive Modules for Innovation__ team.
 
